@@ -10,3 +10,11 @@ spell/
 lazy-lock.json
 
 .DS_Store
+
+# k9s runtime state (K9S_CONFIG_DIR points at the stowed dir)
+k9s/.config/k9s/clusters/
+k9s/.config/k9s/screen-dumps/
+k9s/.config/k9s/benchmarks/
+
+# tpm-managed tmux plugins
+tmux/.tmux/plugins/
