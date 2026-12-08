@@ -1,5 +1,10 @@
 #!/usr/bin/env bash
 # Fuzzy session picker: existing sessions + project dirs. Run inside a tmux popup.
+# tmux server PATH can be minimal; add Homebrew (mac) dirs only where they exist
+for d in /opt/homebrew/bin /usr/local/bin "$HOME/.local/bin"; do
+  [ -d "$d" ] && case ":$PATH:" in *":$d:"*) ;; *) PATH="$d:$PATH" ;; esac
+done
+export PATH
 current=$(tmux display-message -p '#S' 2>/dev/null)
 choice=$(
   {
