@@ -101,6 +101,9 @@ export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/go/bin:$PATH"
 unset GOPATH
 
+# k9s defaults to ~/Library/Application Support on macOS; use the stowed config + skin
+export K9S_CONFIG_DIR="$HOME/.config/k9s"
+
 # Shell integrations
 eval "$(fzf --zsh)"
 eval "$(zoxide init --cmd cd zsh)"
