@@ -1,0 +1,6 @@
+# Keep Pi credentials, device state, and session history out of Git.
+/.pi/agent/*
+!/.pi/agent/AGENTS.md
+!/.pi/agent/mcp.json
+!/.pi/agent/settings.json.example
+!/.pi/agent/skills/
