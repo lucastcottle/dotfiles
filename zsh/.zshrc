@@ -77,6 +77,7 @@ zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
 alias ls='ls --color'
 alias vim='nvim'
 alias c='clear'
+alias sg='ast-grep'
 
 # Add zoxide to path
 export PATH="$HOME/.local/bin:$PATH"
@@ -98,3 +99,4 @@ fi
 
 # Added by Antigravity CLI installer
 export PATH="/Users/lucascottle/.local/bin:$PATH"
+[[ -d "$HOME/opt/REAPER/bin" ]] && export PATH="$HOME/opt/REAPER/bin:$PATH"

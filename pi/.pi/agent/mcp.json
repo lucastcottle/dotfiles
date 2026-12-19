@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "reaper": {
+      "command": "/home/lucas/.local/bin/reaper-mcp-server",
+      "args": [],
+      "exposure": "codemode",
+      "description": "Control REAPER DAW: inspect and edit projects, tracks, MIDI, FX and mixing; render and analyze audio. REAPER must be running with the reapy bridge enabled."
+    },
+    "gimp": {
+      "command": "/home/lucas/.local/bin/uv",
+      "args": [
+        "run",
+        "--directory",
+        "/home/lucas/repos/gimp-mcp",
+        "gimp_mcp_server.py"
+      ],
+      "description": "Control GIMP 3.2 via a local GIMP plugin; tools for images, layers, drawing, export and snapshots"
+    },
+    "fretwire": {
+      "command": "/usr/local/bin/fretwire-mcp",
+      "args": [
+        "--allow-save"
+      ],
+      "exposure": "codemode",
+      "description": "Line 6 HX/Helix/POD Go tools via Fretwire: inspect and edit presets, models and backups. Edits and saves enabled; saves can overwrite device presets. Disconnect the GUI before opening a pedal session."
+    }
+  }
+}

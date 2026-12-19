@@ -1,0 +1,10 @@
+{
+  "theme": "system",
+  "defaultProvider": "openai",
+  "defaultModel": "gpt-6.1-sol",
+  "defaultThinkingLevel": "high",
+  "packages": [
+    "npm:pi-web-access",
+    "npm:pi-openai-long-context"
+  ]
+}
